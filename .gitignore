@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project generated artifacts
+target/
+warnings.txt
+warnings_raw.txt
+warnings_retry.txt
+results.json
+results_retry.json
+verification.csv
+verification_checklist.md
+verification_guide.md
+
