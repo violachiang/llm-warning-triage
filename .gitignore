@@ -29,12 +29,9 @@ env/
 
 # Project generated artifacts
 target/
-warnings.txt
 warnings_raw.txt
 warnings_retry.txt
-results.json
 results_retry.json
-verification.csv
 verification_checklist.md
 verification_guide.md
 
