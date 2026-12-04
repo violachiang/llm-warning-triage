@@ -1,0 +1,41 @@
+target/miniz/examples/example2.c:58:warning:invalidPrintfArgType_uint:%u in format string (no. 1) requires 'unsigned int' but the argument type is 'signed int'.
+target/miniz/examples/example2.c:59:warning:invalidPrintfArgType_uint:%u in format string (no. 1) requires 'unsigned int' but the argument type is 'signed int'.
+target/miniz/examples/example2.c:59:warning:invalidPrintfArgType_uint:%u in format string (no. 3) requires 'unsigned int' but the argument type is 'signed int'.
+target/miniz/examples/example2.c:130:warning:invalidPrintfArgType_uint:%u in format string (no. 1) requires 'unsigned int' but the argument type is 'signed int'.
+target/miniz/examples/example2.c:131:warning:invalidPrintfArgType_uint:%u in format string (no. 1) requires 'unsigned int' but the argument type is 'signed int'.
+target/miniz/examples/example2.c:131:warning:invalidPrintfArgType_uint:%u in format string (no. 3) requires 'unsigned int' but the argument type is 'signed int'.
+target/miniz/examples/example3.c:88:warning:invalidPrintfArgType_uint:%u in format string (no. 2) requires 'unsigned int' but the argument type is 'signed int'.
+target/miniz/examples/example4.c:54:error:resourceLeak:Resource leak: pInfile
+target/miniz/examples/example4.c:63:error:resourceLeak:Resource leak: pInfile
+target/miniz/examples/example4.c:68:error:resourceLeak:Resource leak: pInfile
+target/miniz/examples/example4.c:68:error:memleak:Memory leak: pCmp_data
+target/miniz/examples/example4.c:76:error:resourceLeak:Resource leak: pInfile
+target/miniz/examples/example4.c:76:error:memleak:Memory leak: pCmp_data
+target/miniz/examples/example4.c:86:error:resourceLeak:Resource leak: pInfile
+target/miniz/examples/example5.c:122:warning:invalidPrintfArgType_uint:%u in format string (no. 2) requires 'unsigned int' but the argument type is 'signed int'.
+target/miniz/examples/example6.c:179:warning:nullPointerOutOfResources:If resource allocation fails, then there is a possible null pointer dereference: pFile
+target/miniz/examples/example6.c:129:error:nullPointerArithmetic:Pointer addition with NULL pointer.
+target/miniz/miniz_zip.c:3288:warning:nullPointerRedundantCheck:Either the condition '!pZip' is redundant or there is possible null pointer dereference: pZip.
+target/miniz/miniz_zip.c:3574:warning:nullPointerRedundantCheck:Either the condition '!pZip' is redundant or there is possible null pointer dereference: pZip.
+target/miniz/miniz_zip.c:437:portability:AssignmentAddressToInteger:Assigning a pointer to an integer is not portable.
+target/miniz/miniz_zip.c:437:error:uninitvar:Uninitialized variable: tm
+target/miniz/tests/catch_amalgamated.cpp:3206:warning:assertWithSideEffect:Assert statement calls a function which may have desired side effects: 'stream'. If there are no side effects, consider declaring the method const.
+target/miniz/tests/catch_amalgamated.cpp:3767:error:missingReturn:Found an exit path from function with non-void return type that has missing return statement
+target/miniz/tests/catch_amalgamated.hpp:1680:style:unsafeClassCanLeak:Class 'BenchmarkFunction' is unsafe, 'BenchmarkFunction::f' can leak by wrong usage.
+target/miniz/tests/catch_amalgamated.cpp:5179:warning:nullPointerRedundantCheck:Either the condition 'parent' is redundant or there is possible null pointer dereference: parent.
+target/miniz/tests/catch_amalgamated.cpp:9951:warning:incorrectCharBooleanError:Conversion of char literal '1' to bool always evaluates to true.
+target/miniz/tests/catch_amalgamated.cpp:1880:error:legacyUninitvar:Uninitialized variable: end
+target/miniz/tests/compress_fuzzer.c:44:warning:nullPointerOutOfMemory:If memory allocation fails, then there is a possible null pointer dereference: s
+target/miniz/tests/compress_fuzzer.c:45:warning:nullPointerOutOfMemory:If memory allocation fails, then there is a possible null pointer dereference: s
+target/miniz/tests/compress_fuzzer.c:55:error:nullPointerArithmeticOutOfMemory:If memory allocation fails: pointer addition with NULL pointer.
+target/miniz/tests/flush_fuzzer.c:80:style:unusedAllocatedMemory:Variable 'uncompr' is allocated memory that is never used.
+target/miniz/tests/main.cpp:252:warning:nullPointerOutOfResources:If resource allocation fails, then there is a possible null pointer dereference: f
+target/miniz/tests/main.cpp:261:warning:nullPointerOutOfResources:If resource allocation fails, then there is a possible null pointer dereference: f
+target/miniz/tests/miniz_tester.cpp:351:error:invalidFunctionArgBool:Invalid fputc() argument nr 1. A non-boolean value is required.
+target/miniz/tests/miniz_tester.cpp:882:warning:invalidPrintfArgType_uint:%u in format string (no. 1) requires 'unsigned int' but the argument type is 'signed int'.
+target/miniz/tests/miniz_tester.cpp:883:warning:invalidPrintfArgType_uint:%u in format string (no. 1) requires 'unsigned int' but the argument type is 'signed int'.
+target/miniz/tests/miniz_tester.cpp:884:warning:invalidPrintfArgType_uint:%u in format string (no. 1) requires 'unsigned int' but the argument type is 'signed int'.
+target/miniz/tests/miniz_tester.cpp:1289:portability:invalidPrintfArgType_uint:%llu in format string (no. 2) requires 'unsigned long long' but the argument type is 'int64 {aka signed long long}'.
+target/miniz/tests/miniz_tester.cpp:1289:portability:invalidPrintfArgType_uint:%I64u in format string (no. 2) requires 'unsigned __int64' but the argument type is 'int64 {aka signed long long}'.
+target/miniz/tests/miniz_tester.cpp:343:error:resourceLeak:Resource leak: pInFile
+target/miniz/tests/compress_fuzzer.c:44:warning:ctunullpointerOutOfMemory:If memory allocation fails, then there is a possible null pointer dereference: s
